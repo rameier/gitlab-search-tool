@@ -1,7 +1,7 @@
 # GitLab Search Tool – Session Memory
 
 ## Projektstatus
-Setup-Schritte 1–4 abgeschlossen (2026-02-21).
+Setup-Schritte 1–6 abgeschlossen (2026-02-21).
 
 ## Abgeschlossene Setup-Schritte
 1. ✅ Monorepo mit pnpm Workspaces (`pnpm-workspace.yaml`, root `package.json`, `tsconfig.base.json`)
@@ -9,9 +9,11 @@ Setup-Schritte 1–4 abgeschlossen (2026-02-21).
 3. ✅ Docker Compose (`docker-compose.yml`) gestartet – Qdrant (6333) + Ollama (11434) laufen
 4. ✅ Ollama Model `nomic-embed-text` gepullt (274 MB)
 
+## Abgeschlossene Setup-Schritte (Fortsetzung)
+5. ✅ Backend: Fastify + gitlab.service.ts (getGroupProjects, searchAllRepos) + SSE-Route /api/search/syntax
+6. ✅ Frontend: Vite React + SearchBar (debounce 300ms) + ResultList (gruppiert nach Repo) + ResultItem + useSearch Hook (SSE)
+
 ## Ausstehende Setup-Schritte (aus Spec)
-5. Backend aufsetzen (Fastify, gitlab.service.ts, syntax search route mit SSE)
-6. Frontend aufsetzen (Vite React, SearchBar, ResultList, SSE Hook)
 7. Syntaktische Suche end-to-end testen
 8. Ollama + Qdrant Services implementieren
 9. Indexing Script bauen
