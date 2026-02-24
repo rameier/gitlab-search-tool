@@ -1,4 +1,9 @@
 node_modules
+dist
+target
+build
+
+*.local.json
 
 .env
 .env.local
